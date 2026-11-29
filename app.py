@@ -345,3 +345,24 @@ with tab_about:
         k1.metric("Dataset Rows", f"{dataset_summary['rows']:,}")
         if dataset_summary["avg_calories"] is not None:
             k2.metric("Average Dataset Burn", f"{dataset_summary['avg_calories']:.1f} kcal")
+            
+st.markdown(
+    """
+    <hr style="margin-top: 3rem; margin-bottom: 1rem; border: none; border-top: 1px solid rgba(128, 128, 128, 0.25);" />
+    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: #6c757d; padding-bottom: 1rem;">
+        <div>
+            <a href="https://github.com/pankajrawat2209" target="_blank" style="color: #6c757d; text-decoration: none; font-weight: 500;">
+                GitHub: @pankajrawat2209
+            </a>
+            &nbsp;•&nbsp;
+            <a href="https://github.com/pankajrawat2209/calorie_burnt_prediction-v2" target="_blank" style="color: #6c757d; text-decoration: none;">
+                Source Code
+            </a>
+        </div>
+        <div>
+            Designed &amp; Built by <strong>Pankaj Rawat</strong>
+        </div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
